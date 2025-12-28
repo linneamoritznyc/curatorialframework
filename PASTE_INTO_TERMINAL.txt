@@ -1,0 +1,16 @@
+# PASTE THESE COMMANDS INTO TERMINAL
+# Replace YOUR-USERNAME with your actual GitHub username
+
+cd ~/Desktop/curatorialframework
+
+git init
+
+git add .
+
+git commit -m "Initial commit: Curatorial Framework"
+
+git branch -M main
+
+git remote add origin https://github.com/YOUR-USERNAME/curatorialframework.git
+
+git push -u origin main
